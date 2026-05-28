@@ -572,9 +572,16 @@ footer.bg-light {
     color: var(--gray-800) !important;
 }
 
-footer.bg-light a {
+footer.bg-light a,
+footer a {
     color: var(--gray-600) !important;
     text-align: center;
+    transition: color 0.2s ease;
+}
+
+footer .footer-links.bg-light a:hover,
+footer .footer-links a:hover {
+    color: var(--primary) !important;
 }
 
 
@@ -668,12 +675,14 @@ footer.bg-light a {
     border-top-color: #111 !important;
 }
 
-.dark footer.bg-light a {
-    color: var(--gray-200) !important;
+.dark footer.bg-light a,
+.dark footer a {
+    color: #FFFFFF !important;
 }
 
-.dark footer.bg-light a:hover {
-    color: var(--white) !important;
+.dark footer.bg-light a:hover,
+.dark footer a:hover {
+    color: var(--primary) !important;
 }
 
 /* Auth Page Toggles */
@@ -823,12 +832,14 @@ footer.bg-light a {
     border-top-color: #111 !important;
 }
 
-.dark footer.bg-light a {
-    color: var(--gray-200) !important;
+.dark footer.bg-light a,
+.dark footer a {
+    color: #FFFFFF !important;
 }
 
-.dark footer.bg-light a:hover {
-    color: var(--white) !important;
+.dark footer.bg-light a:hover,
+.dark footer a:hover {
+    color: var(--primary) !important;
 }
 
 /* Footer Social Icons */
@@ -1019,12 +1030,14 @@ body.overflow-hidden .sticky-top {
     border-top-color: #111 !important;
 }
 
-.dark footer.bg-light a {
-    color: var(--gray-200) !important;
+.dark footer.bg-light a,
+.dark footer a {
+    color: #FFFFFF !important;
 }
 
-.dark footer.bg-light a:hover {
-    color: var(--white) !important;
+.dark footer.bg-light a:hover,
+.dark footer a:hover {
+    color: var(--primary) !important;
 }
 
 /* Footer Social Icons */
