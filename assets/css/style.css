@@ -432,6 +432,10 @@ header.scrolled nav {
     color: var(--primary) !important;
 }
 
+.dark .d-nav-mobile .nav-link.active {
+    color: #FFFFFF !important;
+}
+
 /* Theme and RTL toggle buttons styles */
 #theme-toggle,
 #rtl-toggle {
@@ -654,18 +658,28 @@ footer .footer-links a:hover {
     transform: translateX(5px);
 }
 
+.dropdown-item.active {
+    background-color: var(--primary) !important;
+    color: #FFFFFF !important;
+}
+
 .dark .dropdown-menu {
     background-color: #111;
     border: 1px solid var(--gray-800);
 }
 
 .dark .dropdown-item {
-    color: var(--gray-300);
+    color: #FFFFFF !important;
 }
 
 .dark .dropdown-item:hover {
     background-color: rgba(10, 102, 194, 0.1);
     color: var(--primary) !important;
+}
+
+.dark .dropdown-item.active {
+    background-color: var(--primary) !important;
+    color: #FFFFFF !important;
 }
 
 /* Dark Mode Refinements & Auth Toggles */
@@ -1431,4 +1445,14 @@ body.overflow-hidden {
 .dark .bg-secondary.text-white li,
 .dark .bg-secondary.text-white .lead {
     color: #e5e7eb !important;
+}
+
+/* Accordion/FAQ RTL Support */
+[dir="rtl"] .accordion-button {
+    text-align: right !important;
+}
+
+[dir="rtl"] .accordion-button::after {
+    margin-right: auto !important;
+    margin-left: 0 !important;
 }
