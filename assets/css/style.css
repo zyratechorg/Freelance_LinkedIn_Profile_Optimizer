@@ -32,6 +32,23 @@
     --info: #3B82F6;
 }
 
+
+.dark {
+    --white: #000000;
+    --gray-50: #111111;
+    --gray-100: #1F2937;
+    --gray-200: #374151;
+    --gray-300: #4B5563;
+    --gray-400: #9CA3AF;
+    --gray-500: #D1D5DB;
+    --gray-600: #E5E7EB;
+    --gray-700: #F3F4F6;
+    --gray-800: #F9FAFB;
+    --gray-900: #FFFFFF;
+
+    --secondary: #F5F5F5;
+}
+
 /* Brand Utility Overrides for Bootstrap */
 .bg-primary {
     background-color: var(--primary) !important;
@@ -169,22 +186,32 @@ h6 {
 }
 
 /* Avoid solid background colors, use lighter shades */
-section.bg-secondary, 
+/* Custom styles for bg-secondary containers to preserve premium dark contrast */
+section.bg-secondary,
 .bg-secondary.text-white {
-    background-color: var(--gray-100) !important;
-    color: var(--gray-800) !important;
+    background-color: var(--secondary) !important;
+    color: var(--white) !important;
 }
 
-section.bg-secondary h1, 
-section.bg-secondary h2, 
-section.bg-secondary h3, 
-section.bg-secondary h4, 
-section.bg-secondary h5, 
+section.bg-secondary h1,
+section.bg-secondary h2,
+section.bg-secondary h3,
+section.bg-secondary h4,
+section.bg-secondary h5,
 section.bg-secondary h6,
 section.bg-secondary p,
 section.bg-secondary span,
-section.bg-secondary li {
-    color: var(--gray-800) !important;
+section.bg-secondary li,
+.bg-secondary.text-white h1,
+.bg-secondary.text-white h2,
+.bg-secondary.text-white h3,
+.bg-secondary.text-white h4,
+.bg-secondary.text-white h5,
+.bg-secondary.text-white h6,
+.bg-secondary.text-white p,
+.bg-secondary.text-white span,
+.bg-secondary.text-white li {
+    color: var(--white) !important;
 }
 
 /* Typography Utilities */
@@ -397,11 +424,30 @@ header.scrolled nav {
 }
 
 .dark .navbar-nav .nav-link {
-    color: var(--gray-100) !important;
+    color: #FFFFFF !important;
 }
 
 .dark .navbar-nav .nav-link:hover,
 .dark .navbar-nav .nav-link.active {
+    color: var(--primary) !important;
+}
+
+/* Theme and RTL toggle buttons styles */
+#theme-toggle,
+#rtl-toggle {
+    color: var(--secondary) !important;
+    transition: color 0.2s ease;
+}
+
+.dark #theme-toggle,
+.dark #rtl-toggle {
+    color: #FFFFFF !important;
+}
+
+#theme-toggle:hover,
+#rtl-toggle:hover,
+.dark #theme-toggle:hover,
+.dark #rtl-toggle:hover {
     color: var(--primary) !important;
 }
 
@@ -703,7 +749,7 @@ footer.bg-light a {
 .dark span,
 .dark li,
 .dark .lead {
-    color: var(--gray-200) !important;
+    color: var(--gray-700) !important;
 }
 
 .dark .text-muted {
@@ -1243,7 +1289,7 @@ body.overflow-hidden {
 .dark .accordion-body,
 .dark .accordion-item h2,
 .dark .accordion-header button {
-    color: var(--white) !important;
+    color: var(--gray-900) !important;
 }
 
 .dark .accordion-button::after {
@@ -1274,4 +1320,102 @@ body.overflow-hidden {
 /* Blog page container outlines in dark mode */
 .dark .blog-page .card {
     border: 1px solid rgba(255, 255, 255, 0.1) !important;
+}
+
+/* ==========================================================================
+   Consolidated Dark Mode Styles (from dark-mode.css) & Premium bg-secondary 
+   ========================================================================== */
+
+.dark body {
+    background-color: var(--white);
+    color: var(--gray-700);
+}
+
+.dark h1,
+.dark h2,
+.dark h3,
+.dark h4,
+.dark h5,
+.dark h6 {
+    color: var(--gray-900);
+}
+
+.dark header.scrolled {
+    background: rgba(0, 0, 0, 0.98);
+    border-bottom: 1px solid #374151;
+}
+
+.dark .card {
+    background-color: #111111 !important;
+    border: 1px solid #374151 !important;
+}
+
+.dark .text-secondary {
+    color: var(--gray-300) !important;
+}
+
+.dark .navbar-brand .text-secondary,
+.dark footer .navbar-brand .text-secondary {
+    color: var(--secondary) !important;
+}
+
+.dark input,
+.dark textarea,
+.dark select,
+.dark .form-control,
+.dark .form-select,
+.dark .form-control.bg-light,
+.dark .form-control.bg-white,
+.dark .form-select.bg-light,
+.dark .form-select.bg-white {
+    background-color: #111 !important;
+    border-color: #374151 !important;
+    color: #F5F5F5 !important;
+}
+
+.dark .form-label {
+    color: #FFFFFF !important;
+}
+
+.dark .btn-secondary {
+    background-color: #1f2937;
+    color: #F5F5F5;
+}
+
+.dark .btn-secondary:hover {
+    background-color: var(--gray-200);
+}
+
+/* Premium bg-secondary / CTA styling overrides in Dark Mode (PITCH BLACK BACKGROUND) */
+.dark section.bg-secondary,
+.dark .bg-secondary.text-white {
+    background-color: #000000 !important;
+    /* Pitch Black in Dark Mode */
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+}
+
+.dark section.bg-secondary h1,
+.dark section.bg-secondary h2,
+.dark section.bg-secondary h3,
+.dark section.bg-secondary h4,
+.dark section.bg-secondary h5,
+.dark section.bg-secondary h6,
+.dark .bg-secondary.text-white h1,
+.dark .bg-secondary.text-white h2,
+.dark .bg-secondary.text-white h3,
+.dark .bg-secondary.text-white h4,
+.dark .bg-secondary.text-white h5,
+.dark .bg-secondary.text-white h6 {
+    color: #ffffff !important;
+}
+
+.dark section.bg-secondary p,
+.dark section.bg-secondary span,
+.dark section.bg-secondary li,
+.dark section.bg-secondary .lead,
+.dark .bg-secondary.text-white p,
+.dark .bg-secondary.text-white span,
+.dark .bg-secondary.text-white li,
+.dark .bg-secondary.text-white .lead {
+    color: #e5e7eb !important;
 }

@@ -15,7 +15,7 @@
     --gray-700: #F3F4F6;
     --gray-800: #F9FAFB;
     --gray-900: #FFFFFF;
-    
+
     --secondary: #F5F5F5;
 }
 
@@ -24,7 +24,12 @@
     color: var(--gray-700);
 }
 
-.dark h1, .dark h2, .dark h3, .dark h4, .dark h5, .dark h6 {
+.dark h1,
+.dark h2,
+.dark h3,
+.dark h4,
+.dark h5,
+.dark h6 {
     color: var(--gray-900);
 }
 
@@ -47,7 +52,9 @@
     color: var(--secondary) !important;
 }
 
-.dark input, .dark textarea, .dark select,
+.dark input,
+.dark textarea,
+.dark select,
 .dark .form-control,
 .dark .form-select,
 .dark .form-control.bg-light,
@@ -59,6 +66,10 @@
     color: #F5F5F5 !important;
 }
 
+.dark .form-label {
+    color: #FFFFFF !important;
+}
+
 .dark .btn-secondary {
     background-color: #1f2937;
     color: #F5F5F5;
@@ -66,4 +77,23 @@
 
 .dark .btn-secondary:hover {
     background-color: var(--gray-200);
+}
+
+/* Theme and RTL toggle buttons styles */
+#theme-toggle,
+#rtl-toggle {
+    color: var(--secondary) !important;
+    transition: color 0.2s ease;
+}
+
+.dark #theme-toggle,
+.dark #rtl-toggle {
+    color: #FFFFFF !important;
+}
+
+#theme-toggle:hover,
+#rtl-toggle:hover,
+.dark #theme-toggle:hover,
+.dark #rtl-toggle:hover {
+    color: var(--primary) !important;
 }
